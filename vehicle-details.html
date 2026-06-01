@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KIA Bhutan - Detailed specifications, features, and gallery for KIA vehicles.">
+    <title>Vehicle Details - KIA Bhutan | Premium Vehicles in Bhutan</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS for Vehicle Details Page -->
+    <link rel="stylesheet" href="details.css">
+</head>
+<body>
+
+    <!--HEADER / NAVIGATION SECTION
+         This navbar is IDENTICAL on all pages -->
+    <header>
+        <!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">KIA</span>
+                    <span class="logo-subtext">BHUTAN</span>
+                </a>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="vehicles.html" id="vehiclesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="vehiclesDropdown">
+                                <li><a class="dropdown-item" href="vehicles.html">All Vehicles</a></li>
+                                <li><a class="dropdown-item" href="vehicle-details.html">Vehicle Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="finance.html">Finance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="offers.html">Offers</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                                <li><a class="dropdown-item" href="news.html">News & Events</a></li>
+                                <li><a class="dropdown-item" href="reviews.html">Customer Reviews</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Test Drive Button -->
+                    <a href="test-drive.html" class="btn btn-primary nav-cta-btn">Book Test Drive</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE BANNER SECTION -->
+    <section class="page-banner">
+        <div class="banner-overlay"></div>
+        <div class="container">
+            <div class="banner-content">
+                <h1 class="banner-title">KIA Seltos</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item"><a href="vehicles.html">Vehicles</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">KIA Seltos</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- VEHICLE GALLERY SECTION
+         Large car gallery with main image and thumbnails -->
+    <section class="vehicle-gallery section-padding">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Main Gallery Column -->
+                <div class="col-lg-8">
+                    <!-- Main Image Display -->
+                    <div class="main-image-container">
+                        <img src="kia-seltos.jpeg" alt="KIA Seltos Main View" id="mainImage" class="main-vehicle-image">
+                        <!-- Image Zoom Overlay -->
+                        <div class="image-zoom-btn" id="zoomBtn">
+                            <i class="bi bi-zoom-in"></i>
+                        </div>
+                    </div>
+                    <!-- Thumbnail Gallery -->
+                    <div class="thumbnail-gallery">
+                        <div class="thumbnail active" data-image="https://www.kia.com/content/dam/kwcms/au/en/images/showroom/seltos/exterior360/pluton-blue-fusion-black-roof/Kia-seltos-gt-awd-pluton-blue-two-tone_00000.png">
+                            <img src="image-folder/KIA Seltos Front View.avif" alt="KIA Seltos Front View">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.dealer.com/ddc/vehicles/2026/Kia/Seltos/SUV/trim_LX_020e42/perspective/side-left/2026_24.png">
+                            <img src="image-folder/KIA Seltos Side View.png" alt="KIA Seltos Side View">
+                        </div>
+                        <div class="thumbnail" data-image="https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Seltos_SP2_23my/Features/360vr/Exterior/09-Pluton-blue/PLU_29.png">
+                            <img src="image-folder/Kia seltos rear view.avif" alt="KIA Seltos Rear View">
+                        </div>
+                        <div class="thumbnail" data-image="https://motoroctane.com/wp-content/uploads/2024/01/5-4.png">
+                            <img src="image-folder/kia-sonet interior.avif" alt="KIA Seltos Interior">
+                        </div>
+                        <div class="thumbnail" data-image="https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021KIS08_640/2021KIS080008_640_11.png">
+                            <img src="image-folder/KIA Seltos Dashboard.webp" alt="KIA Seltos Dashboard">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Quick Info Column -->
+                <div class="col-lg-4">
+                    <div class="vehicle-quick-info">
+                        <span class="vehicle-badge">Popular Choice</span>
+                        <h2 class="vehicle-title">KIA Seltos</h2>
+                        <p class="vehicle-tagline">The Bold and Dynamic Compact SUV</p>
+                        
+                        <!-- Price Section -->
+                        <div class="price-section">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-value">Nu. 2,500,000</span>
+                        </div>
+
+                        <!-- Quick Specs -->
+                        <div class="quick-specs">
+                            <div class="spec-item">
+                                <i class="bi bi-speedometer2"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">Engine</span>
+                                    <span class="spec-value">1.5L Turbo GDi</span>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <i class="bi bi-gear-fill"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">Transmission</span>
+                                    <span class="spec-value">7-Speed DCT</span>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <i class="bi bi-fuel-pump-fill"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">Fuel Type</span>
+                                    <span class="spec-value">Petrol</span>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <i class="bi bi-car-front-fill"></i>
+                                <div class="spec-info">
+                                    <span class="spec-label">Body Type</span>
+                                    <span class="spec-value">Compact SUV</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="action-buttons">
+                            <a href="test-drive.html" class="btn btn-primary btn-lg w-100">
+                                <i class="bi bi-calendar-check"></i> Book Test Drive
+                            </a>
+                            <a href="finance.html" class="btn btn-outline-dark btn-lg w-100">
+                                <i class="bi bi-calculator"></i> Calculate EMI
+                            </a>
+                            <a href="contact.html" class="btn btn-dark btn-lg w-100">
+                                <i class="bi bi-chat-dots"></i> Request Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIFICATIONS TAB SECTION -->
+    <section class="specifications-section section-padding bg-light">
+        <div class="container">
+            <!-- Tabs Navigation -->
+            <ul class="nav nav-tabs spec-tabs" id="specTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="overview-tab" data-bs-toggle="tab" data-bs-target="#overview" type="button" role="tab" aria-controls="overview" aria-selected="true">
+                        <i class="bi bi-info-circle"></i> Overview
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab" aria-controls="specs" aria-selected="false">
+                        <i class="bi bi-clipboard-data"></i> Specifications
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="features-tab" data-bs-toggle="tab" data-bs-target="#features" type="button" role="tab" aria-controls="features" aria-selected="false">
+                        <i class="bi bi-star"></i> Features
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="safety-tab" data-bs-toggle="tab" data-bs-target="#safety" type="button" role="tab" aria-controls="safety" aria-selected="false">
+                        <i class="bi bi-shield-check"></i> Safety
+                    </button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content spec-tab-content" id="specTabContent">
+                <!-- Overview Tab -->
+                <div class="tab-pane fade show active" id="overview" role="tabpanel" aria-labelledby="overview-tab">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h3 class="tab-section-title">About KIA Seltos</h3>
+                            <p class="tab-description">The KIA Seltos is a bold and dynamic compact SUV that combines style, technology, and performance. With its striking design, advanced features, and powerful engine options, the Seltos is perfect for those who seek adventure without compromising on comfort.</p>
+                            <p class="tab-description">Featuring a muscular stance, LED lighting, and premium interior materials, the Seltos stands out on every road. Whether navigating city streets or exploring off-road terrains, this versatile SUV delivers an exceptional driving experience.</p>
+                        </div>
+                        <div class="col-lg-6">
+                            <h3 class="tab-section-title">Key Highlights</h3>
+                            <ul class="highlights-list">
+                                <li><i class="bi bi-check-circle-fill"></i> 10.25-inch HD Touchscreen Display</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Bose Premium Sound System</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 360-Degree Camera System</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Ventilated Front Seats</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Wireless Phone Charger</li>
+                                <li><i class="bi bi-check-circle-fill"></i> UVO Connected Car Technology</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Smart Pure Air Purifier</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Drive Mode Select</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Specifications Tab -->
+                <div class="tab-pane fade" id="specs" role="tabpanel" aria-labelledby="specs-tab">
+                    <div class="row g-4">
+                        <!-- Engine Specifications -->
+                        <div class="col-lg-6">
+                            <div class="spec-card">
+                                <h4 class="spec-card-title"><i class="bi bi-engine"></i> Engine & Performance</h4>
+                                <table class="spec-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Engine Type</td>
+                                            <td>1.5L Turbo GDi</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Displacement</td>
+                                            <td>1497 cc</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Max Power</td>
+                                            <td>140 PS @ 6000 rpm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Max Torque</td>
+                                            <td>242 Nm @ 1500-3200 rpm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Transmission</td>
+                                            <td>7-Speed Dual Clutch</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Fuel Type</td>
+                                            <td>Petrol</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Dimensions -->
+                        <div class="col-lg-6">
+                            <div class="spec-card">
+                                <h4 class="spec-card-title"><i class="bi bi-rulers"></i> Dimensions</h4>
+                                <table class="spec-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Length</td>
+                                            <td>4315 mm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Width</td>
+                                            <td>1800 mm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Height</td>
+                                            <td>1620 mm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Wheelbase</td>
+                                            <td>2610 mm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Ground Clearance</td>
+                                            <td>190 mm</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Boot Space</td>
+                                            <td>433 Litres</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Fuel & Efficiency -->
+                        <div class="col-lg-6">
+                            <div class="spec-card">
+                                <h4 class="spec-card-title"><i class="bi bi-fuel-pump"></i> Fuel & Efficiency</h4>
+                                <table class="spec-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Fuel Tank Capacity</td>
+                                            <td>50 Litres</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mileage (City)</td>
+                                            <td>14 km/l</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mileage (Highway)</td>
+                                            <td>18 km/l</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Emission Standard</td>
+                                            <td>BS6</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Wheels & Brakes -->
+                        <div class="col-lg-6">
+                            <div class="spec-card">
+                                <h4 class="spec-card-title"><i class="bi bi-circle"></i> Wheels & Brakes</h4>
+                                <table class="spec-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>Wheel Size</td>
+                                            <td>18-inch Alloy</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Tyre Size</td>
+                                            <td>215/55 R18</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Front Brakes</td>
+                                            <td>Ventilated Disc</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Rear Brakes</td>
+                                            <td>Solid Disc</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Tab -->
+                <div class="tab-pane fade" id="features" role="tabpanel" aria-labelledby="features-tab">
+                    <div class="row g-4">
+                        <!-- Exterior Features -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="feature-card-detail">
+                                <div class="feature-icon-detail">
+                                    <i class="bi bi-car-front"></i>
+                                </div>
+                                <h4 class="feature-title-detail">Exterior</h4>
+                                <ul class="feature-list">
+                                    <li>LED Headlamps with DRL</li>
+                                    <li>LED Tail Lamps</li>
+                                    <li>Chrome Door Handles</li>
+                                    <li>Shark Fin Antenna</li>
+                                    <li>Roof Rails</li>
+                                    <li>Outside Mirrors with LED Indicators</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Interior Features -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="feature-card-detail">
+                                <div class="feature-icon-detail">
+                                    <i class="bi bi-display"></i>
+                                </div>
+                                <h4 class="feature-title-detail">Interior</h4>
+                                <ul class="feature-list">
+                                    <li>Leather Wrapped Steering</li>
+                                    <li>Dual-tone Interior</li>
+                                    <li>Ambient Mood Lighting</li>
+                                    <li>Ventilated Front Seats</li>
+                                    <li>Rear AC Vents</li>
+                                    <li>Push Button Start</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Technology Features -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="feature-card-detail">
+                                <div class="feature-icon-detail">
+                                    <i class="bi bi-cpu"></i>
+                                </div>
+                                <h4 class="feature-title-detail">Technology</h4>
+                                <ul class="feature-list">
+                                    <li>10.25" HD Touchscreen</li>
+                                    <li>Apple CarPlay & Android Auto</li>
+                                    <li>Bose Sound System</li>
+                                    <li>Wireless Charger</li>
+                                    <li>Digital Instrument Cluster</li>
+                                    <li>Voice Command System</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Comfort Features -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="feature-card-detail">
+                                <div class="feature-icon-detail">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+                                <h4 class="feature-title-detail">Comfort</h4>
+                                <ul class="feature-list">
+                                    <li>Automatic Climate Control</li>
+                                    <li>Air Purifier with AQI Display</li>
+                                    <li>Sunroof</li>
+                                    <li>Power Adjustable Seats</li>
+                                    <li>Cruise Control</li>
+                                    <li>Auto-dimming IRVM</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Convenience Features -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="feature-card-detail">
+                                <div class="feature-icon-detail">
+                                    <i class="bi bi-key"></i>
+                                </div>
+                                <h4 class="feature-title-detail">Convenience</h4>
+                                <ul class="feature-list">
+                                    <li>Smart Key with Push Start</li>
+                                    <li>Paddle Shifters</li>
+                                    <li>Drive Mode Select</li>
+                                    <li>Traction Control Modes</li>
+                                    <li>Rain Sensing Wipers</li>
+                                    <li>Auto Headlamps</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Connectivity Features -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="feature-card-detail">
+                                <div class="feature-icon-detail">
+                                    <i class="bi bi-wifi"></i>
+                                </div>
+                                <h4 class="feature-title-detail">Connectivity</h4>
+                                <ul class="feature-list">
+                                    <li>UVO Connected Car Tech</li>
+                                    <li>Remote Engine Start/Stop</li>
+                                    <li>Vehicle Tracking</li>
+                                    <li>Over-the-Air Updates</li>
+                                    <li>Multiple USB Ports</li>
+                                    <li>Bluetooth Multi-connectivity</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Safety Tab -->
+                <div class="tab-pane fade" id="safety" role="tabpanel" aria-labelledby="safety-tab">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h3 class="tab-section-title">Safety First</h3>
+                            <p class="tab-description">The KIA Seltos comes equipped with a comprehensive suite of safety features designed to protect you and your loved ones on every journey.</p>
+                            
+                            <div class="safety-features-list">
+                                <div class="safety-item">
+                                    <i class="bi bi-shield-fill-check"></i>
+                                    <div class="safety-info">
+                                        <h5>6 Airbags</h5>
+                                        <p>Front, side, and curtain airbags for comprehensive protection</p>
+                                    </div>
+                                </div>
+                                <div class="safety-item">
+                                    <i class="bi bi-shield-fill-check"></i>
+                                    <div class="safety-info">
+                                        <h5>ABS with EBD</h5>
+                                        <p>Anti-lock Braking System with Electronic Brake-force Distribution</p>
+                                    </div>
+                                </div>
+                                <div class="safety-item">
+                                    <i class="bi bi-shield-fill-check"></i>
+                                    <div class="safety-info">
+                                        <h5>Electronic Stability Control</h5>
+                                        <p>Maintains vehicle stability during extreme maneuvers</p>
+                                    </div>
+                                </div>
+                                <div class="safety-item">
+                                    <i class="bi bi-shield-fill-check"></i>
+                                    <div class="safety-info">
+                                        <h5>Hill Start Assist</h5>
+                                        <p>Prevents rollback when starting on inclines</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <h3 class="tab-section-title">Advanced Safety Features</h3>
+                            <div class="safety-grid">
+                                <div class="safety-card">
+                                    <i class="bi bi-camera-video"></i>
+                                    <span>360 Camera</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-brightness-high"></i>
+                                    <span>Blind Spot Detection</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-exclamation-triangle"></i>
+                                    <span>Forward Collision Warning</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-arrow-left-right"></i>
+                                    <span>Lane Keep Assist</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Rear Cross Traffic Alert</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-p-circle"></i>
+                                    <span>Front Parking Sensors</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-lock"></i>
+                                    <span>ISOFIX Child Seat Mounts</span>
+                                </div>
+                                <div class="safety-card">
+                                    <i class="bi bi-lightning"></i>
+                                    <span>Tyre Pressure Monitor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERIOR/EXTERIOR GALLERY SECTION -->
+    <section class="gallery-section section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Visual Tour</span>
+                <h2 class="section-title">Interior & Exterior Gallery</h2>
+                <p class="section-description">Experience every angle of the KIA Seltos</p>
+            </div>
+
+            <!-- Gallery Filter Buttons -->
+            <div class="gallery-filter text-center">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item exterior">
+                    <img src="kia-seltos.jpeg" alt="KIA Seltos Exterior View 1">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+                <div class="gallery-item interior">
+                    <img src="kia-sonet interior.avif" alt="KIA Seltos Interior View 1">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+                <div class="gallery-item exterior">
+                    <img src="kia-carnival.jpeg" alt="KIA Seltos Exterior View 2">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+                <div class="gallery-item interior">
+                    <img src="Kia-Seltos-interior 2.png" alt="KIA Seltos Interior View 2">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+                <div class="gallery-item exterior">
+                    <img src="Kia-EV-6.png" alt="KIA Seltos Exterior View 3">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+                <div class="gallery-item interior">
+                    <img src="Clavis EV interior 3.webp" alt="KIA Seltos Interior View 3">
+                    <div class="gallery-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--FINANCE OPTIONS SECTION -->
+    <section class="finance-options-section section-padding bg-light">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <span class="section-subtitle">Easy Ownership</span>
+                    <h2 class="section-title">Finance Your Dream KIA</h2>
+                    <p class="section-description">Make the KIA Seltos yours with our flexible financing options. We partner with leading banks to offer competitive interest rates and convenient EMI plans.</p>
+                    
+                    <div class="finance-highlights">
+                        <div class="finance-highlight-item">
+                            <i class="bi bi-percent"></i>
+                            <div>
+                                <h5>Low Interest Rates</h5>
+                                <p>Starting from 7.5% per annum</p>
+                            </div>
+                        </div>
+                        <div class="finance-highlight-item">
+                            <i class="bi bi-calendar3"></i>
+                            <div>
+                                <h5>Flexible Tenure</h5>
+                                <p>Up to 7 years repayment period</p>
+                            </div>
+                        </div>
+                        <div class="finance-highlight-item">
+                            <i class="bi bi-cash-stack"></i>
+                            <div>
+                                <h5>Low Down Payment</h5>
+                                <p>Start with just 10% down payment</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="finance-buttons">
+                        <a href="finance.html" class="btn btn-primary btn-lg">
+                            <i class="bi bi-calculator"></i> Calculate EMI
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-dark btn-lg">
+                            <i class="bi bi-chat-dots"></i> Talk to Expert
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="emi-preview-card">
+                        <h4 class="emi-card-title">Estimated EMI</h4>
+                        <div class="emi-amount">Nu. 35,420<span>/month</span></div>
+                        <div class="emi-details">
+                            <div class="emi-detail-item">
+                                <span class="label">Loan Amount</span>
+                                <span class="value">Nu. 2,250,000</span>
+                            </div>
+                            <div class="emi-detail-item">
+                                <span class="label">Interest Rate</span>
+                                <span class="value">8.5%</span>
+                            </div>
+                            <div class="emi-detail-item">
+                                <span class="label">Tenure</span>
+                                <span class="value">7 Years</span>
+                            </div>
+                        </div>
+                        <p class="emi-note">*Calculated with 10% down payment. Actual EMI may vary based on loan terms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOK TEST DRIVE CTA SECTION -->
+    <section class="test-drive-cta">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Ready to Experience the KIA Seltos?</h2>
+                <p class="cta-text">Book a test drive today and discover the perfect blend of style, performance, and technology.</p>
+                <div class="cta-buttons">
+                    <a href="test-drive.html" class="btn btn-primary btn-lg">
+                        <i class="bi bi-calendar-check"></i> Book Test Drive
+                    </a>
+                    <a href="contact.html" class="btn btn-outline-light btn-lg">
+                        <i class="bi bi-telephone"></i> Call Us Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION
+         This footer is IDENTICAL on all pages -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Footer Column 1 - About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <span class="logo-text">KIA</span>
+                        <span class="logo-subtext">BHUTAN</span>
+                    </div>
+                    <p class="footer-about">KIA Bhutan is the authorized dealer for KIA vehicles in the Kingdom of Bhutan. We are committed to providing exceptional vehicles and services to our valued customers.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 - Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="vehicles.html">Vehicles</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 - Services -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Repairs</a></li>
+                        <li><a href="finance.html">Financing</a></li>
+                        <li><a href="test-drive.html">Test Drive</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 - Contact Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Norzin Lam, Thimphu, Bhutan</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+975 2 333 456</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>info@kiabhutan.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2024 KIA Bhutan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- IMAGE ZOOM MODAL -->
+    <div class="image-modal" id="imageModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose"><i class="bi bi-x-lg"></i></button>
+            <img src="" alt="Zoomed Image" id="modalImage">
+        </div>
+    </div>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript for Vehicle Details Page -->
+    <script src="details.js"></script>
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events | KIA Bhutan</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="news.css">
+</head>
+<body>
+
+      <!--
+         HEADER / NAVIGATION SECTION
+         This navbar is IDENTICAL on all pages
+     -->
+    <header>
+        <!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">KIA</span>
+                    <span class="logo-subtext">BHUTAN</span>
+                </a>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="vehicles.html" id="vehiclesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="vehiclesDropdown">
+                                <li><a class="dropdown-item" href="vehicles.html">All Vehicles</a></li>
+                                <li><a class="dropdown-item" href="vehicle-details.html">Vehicle Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="finance.html">Finance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="offers.html">Offers</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                                <li><a class="dropdown-item" href="news.html">News & Events</a></li>
+                                <li><a class="dropdown-item" href="reviews.html">Customer Reviews</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Test Drive Button -->
+                    <a href="test-drive.html" class="btn btn-primary nav-cta-btn">Book Test Drive</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="news-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-lg-8 mx-auto text-center">
+                    <span class="hero-badge">Stay Updated</span>
+                    <h1 class="hero-title">News & Events</h1>
+                    <p class="hero-subtitle">Stay informed about the latest KIA news, upcoming events, and automotive industry updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured News Section -->
+    <section class="featured-news">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="featured-card">
+                        <div class="featured-image">
+                            <img src="Featured image.jpg" alt="Featured News">
+                            <span class="featured-badge">Featured</span>
+                        </div>
+                        <div class="featured-content">
+                            <div class="news-meta">
+                                <span class="news-category">Launch</span>
+                                <span class="news-date"><i class="bi bi-calendar3"></i> December 15, 2024</span>
+                            </div>
+                            <h2 class="featured-title">All-New KIA EV9 Arrives in Bhutan</h2>
+                            <p class="featured-excerpt">Experience the future of electric mobility with the revolutionary KIA EV9. Now available at KIA Bhutan showrooms with exclusive launch offers.</p>
+                            <a href="#" class="btn btn-primary">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="side-news">
+                        <div class="side-news-item">
+                            <img src="news-thumb-1.jpg" alt="News">
+                            <div class="side-news-content">
+                                <span class="news-date">Dec 10, 2024</span>
+                                <h4>KIA Wins Best SUV Award 2024</h4>
+                            </div>
+                        </div>
+                        <div class="side-news-item">
+                            <img src="news-thumb-2.jpg" alt="News">
+                            <div class="side-news-content">
+                                <span class="news-date">Dec 5, 2024</span>
+                                <h4>New Service Center Opening in Paro</h4>
+                            </div>
+                        </div>
+                        <div class="side-news-item">
+                            <img src="news-thumb-3.jpg" alt="News">
+                            <div class="side-news-content">
+                                <span class="news-date">Nov 28, 2024</span>
+                                <h4>Winter Service Campaign Launched</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter Section -->
+    <section class="news-filter-section">
+        <div class="container">
+            <div class="filter-wrapper">
+                <h3 class="filter-title">Browse by Category</h3>
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-filter="all">All News</button>
+                    <button class="filter-btn" data-filter="launch">New Launches</button>
+                    <button class="filter-btn" data-filter="event">Events</button>
+                    <button class="filter-btn" data-filter="award">Awards</button>
+                    <button class="filter-btn" data-filter="service">Service</button>
+                    <button class="filter-btn" data-filter="technology">Technology</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section class="latest-news">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Latest Updates</span>
+                <h2 class="section-title">Latest Automotive News</h2>
+            </div>
+            <div class="row g-4" id="newsGrid">
+                <!-- News Card 1 -->
+                <div class="col-lg-4 col-md-6 news-item" data-category="launch">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="news-thumb-2.jpg" alt="KIA Sportage">
+                            <span class="category-tag">Launch</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-date"><i class="bi bi-calendar3"></i> Dec 12, 2024</span>
+                                <span class="news-read"><i class="bi bi-clock"></i> 5 min read</span>
+                            </div>
+                            <h3 class="news-title">2025 KIA Sportage: A Complete Redesign</h3>
+                            <p class="news-excerpt">The all-new Sportage brings a bold new design language with enhanced technology features and improved fuel efficiency.</p>
+                            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- News Card 2 -->
+                <div class="col-lg-4 col-md-6 news-item" data-category="event">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="news-2.jpg" alt="KIA Event">
+                            <span class="category-tag">Event</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-date"><i class="bi bi-calendar3"></i> Dec 8, 2024</span>
+                                <span class="news-read"><i class="bi bi-clock"></i> 3 min read</span>
+                            </div>
+                            <h3 class="news-title">KIA Bhutan Auto Expo 2024 Highlights</h3>
+                            <p class="news-excerpt">Recap of the exciting KIA showcase at the Bhutan Auto Expo featuring new models and exclusive offers.</p>
+                            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- News Card 3 -->
+                <div class="col-lg-4 col-md-6 news-item" data-category="technology">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="kia technology.jpg" alt="KIA Technology">
+                            <span class="category-tag">Technology</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-date"><i class="bi bi-calendar3"></i> Dec 5, 2024</span>
+                                <span class="news-read"><i class="bi bi-clock"></i> 6 min read</span>
+                            </div>
+                            <h3 class="news-title">KIA&apos;s Advanced Driver Assistance Systems</h3>
+                            <p class="news-excerpt">Learn about the cutting-edge safety features and autonomous driving technology in new KIA vehicles.</p>
+                            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- News Card 4 -->
+                <div class="col-lg-4 col-md-6 news-item" data-category="award">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="kia award.jpg" alt="KIA Award">
+                            <span class="category-tag">Award</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-date"><i class="bi bi-calendar3"></i> Nov 30, 2024</span>
+                                <span class="news-read"><i class="bi bi-clock"></i> 4 min read</span>
+                            </div>
+                            <h3 class="news-title">KIA Telluride Named Best Family SUV</h3>
+                            <p class="news-excerpt">The KIA Telluride continues its winning streak with another prestigious award for family vehicles.</p>
+                            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- News Card 5 -->
+                <div class="col-lg-4 col-md-6 news-item" data-category="service">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="kia service.jpg" alt="KIA Service">
+                            <span class="category-tag">Service</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-date"><i class="bi bi-calendar3"></i> Nov 25, 2024</span>
+                                <span class="news-read"><i class="bi bi-clock"></i> 3 min read</span>
+                            </div>
+                            <h3 class="news-title">Extended Warranty Program Announced</h3>
+                            <p class="news-excerpt">KIA Bhutan introduces comprehensive extended warranty coverage for peace of mind ownership.</p>
+                            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- News Card 6 -->
+                <div class="col-lg-4 col-md-6 news-item" data-category="launch">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="kia electic.jpg" alt="KIA Electric">
+                            <span class="category-tag">Launch</span>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-date"><i class="bi bi-calendar3"></i> Nov 20, 2024</span>
+                                <span class="news-read"><i class="bi bi-clock"></i> 5 min read</span>
+                            </div>
+                            <h3 class="news-title">KIA EV6 GT: Performance Meets Electric</h3>
+                            <p class="news-excerpt">The high-performance electric vehicle redefines what&apos;s possible with sustainable mobility.</p>
+                            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-light btn-lg" id="loadMoreNews">Load More News</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="events-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Mark Your Calendar</span>
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Join us at these exciting events and experience KIA firsthand</p>
+            </div>
+            <div class="row g-4">
+                <!-- Event Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-date-badge">
+                            <span class="event-day">25</span>
+                            <span class="event-month">DEC</span>
+                        </div>
+                        <div class="event-image">
+                            <img src="kia sale.jpg" alt="Year End Sale">
+                        </div>
+                        <div class="event-content">
+                            <span class="event-type">Sales Event</span>
+                            <h3 class="event-title">Year-End Mega Sale</h3>
+                            <p class="event-location"><i class="bi bi-geo-alt"></i> KIA Showroom, Thimphu</p>
+                            <p class="event-time"><i class="bi bi-clock"></i> 10:00 AM - 6:00 PM</p>
+                            <a href="contact.html" class="btn btn-primary btn-sm">Register Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-date-badge">
+                            <span class="event-day">05</span>
+                            <span class="event-month">JAN</span>
+                        </div>
+                        <div class="event-image">
+                            <img src="kia test drive.jpg" alt="Test Drive Event">
+                        </div>
+                        <div class="event-content">
+                            <span class="event-type">Experience</span>
+                            <h3 class="event-title">EV Test Drive Weekend</h3>
+                            <p class="event-location"><i class="bi bi-geo-alt"></i> Paro Valley</p>
+                            <p class="event-time"><i class="bi bi-clock"></i> 9:00 AM - 5:00 PM</p>
+                            <a href="contact.html" class="btn btn-primary btn-sm">Register Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-date-badge">
+                            <span class="event-day">15</span>
+                            <span class="event-month">JAN</span>
+                        </div>
+                        <div class="event-image">
+                            <img src="kia camp.jpg" alt="Service Camp">
+                        </div>
+                        <div class="event-content">
+                            <span class="event-type">Service</span>
+                            <h3 class="event-title">Free Service Camp</h3>
+                            <p class="event-location"><i class="bi bi-geo-alt"></i> All Service Centers</p>
+                            <p class="event-time"><i class="bi bi-clock"></i> 8:00 AM - 4:00 PM</p>
+                            <a href="contact.html" class="btn btn-primary btn-sm">Register Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-wrapper">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="newsletter-title">Subscribe to Our Newsletter</h2>
+                        <p class="newsletter-text">Get the latest news, offers, and updates delivered to your inbox.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                                <button class="btn btn-primary" type="submit">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION
+         This footer will be IDENTICAL on all pages -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Footer Column 1 - About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <span class="logo-text">KIA</span>
+                        <span class="logo-subtext">BHUTAN</span>
+                    </div>
+                    <p class="footer-about">KIA Bhutan is the authorized dealer for KIA vehicles in the Kingdom of Bhutan. We are committed to providing exceptional vehicles and services to our valued customers.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 - Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="vehicles.html">Vehicles</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 - Services -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Repairs</a></li>
+                        <li><a href="finance.html">Financing</a></li>
+                        <li><a href="test-drive.html">Test Drive</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 - Contact Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Norzin Lam, Thimphu, Bhutan</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+975 2 333 456</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>info@kiabhutan.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+        <p class="copyright">&copy; 2024 KIA Bhutan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom JS -->
+    <script src="news.js"></script>
+</body>
+</html>

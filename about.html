@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about KIA Bhutan - Your trusted KIA dealership. Discover our history, mission, vision, and dedicated team.">
+    <title>About Us - KIA Bhutan | Our Story & Mission</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS for About Page -->
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION SECTION
+         This navbar is IDENTICAL on all pages -->
+    <header>
+<!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">KIA</span>
+                    <span class="logo-subtext">BHUTAN</span>
+                </a>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="vehicles.html" id="vehiclesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="vehiclesDropdown">
+                                <li><a class="dropdown-item" href="vehicles.html">All Vehicles</a></li>
+                                <li><a class="dropdown-item" href="vehicle-details.html">Vehicle Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="finance.html">Finance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="offers.html">Offers</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                                <li><a class="dropdown-item" href="news.html">News & Events</a></li>
+                                <li><a class="dropdown-item" href="reviews.html">Customer Reviews</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Test Drive Button -->
+                    <a href="test-drive.html" class="btn btn-primary nav-cta-btn">Book Test Drive</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE BANNER SECTION
+         Hero banner for About page -->
+    <section class="page-banner">
+        <div class="banner-overlay"></div>
+        <div class="container">
+            <div class="banner-content">
+                <h1 class="banner-title">About Us</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">About Us</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPANY INTRODUCTION SECTION -->
+    <section class="company-intro section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Image Column -->
+                <div class="col-lg-6">
+                    <div class="intro-image">
+                        <img src="https://images.unsplash.com/photo-1562141961-b5d1a9ee0b5e?w=800&h=600&fit=crop" alt="KIA Bhutan Showroom">
+                        <div class="experience-badge">
+                            <span class="years">15+</span>
+                            <span class="text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Column -->
+                <div class="col-lg-6">
+                    <div class="intro-content">
+                        <span class="section-subtitle">Who We Are</span>
+                        <h2 class="section-title">Welcome to KIA Bhutan</h2>
+                        <p class="intro-text">KIA Bhutan is the authorized dealership for KIA vehicles in the Kingdom of Bhutan. Since our establishment, we have been committed to bringing world-class automotive excellence to the Land of the Thunder Dragon.</p>
+                        <p class="intro-text">Our state-of-the-art showroom in Thimphu showcases the complete range of KIA vehicles, from compact cars to premium SUVs. We pride ourselves on delivering exceptional customer service, genuine parts, and certified maintenance.</p>
+                        <div class="intro-features">
+                            <div class="feature-item">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Authorized KIA Dealership</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Genuine Parts & Accessories</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Certified Service Center</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Customer-First Approach</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION & VISION SECTION -->
+    <section class="mission-vision section-padding bg-light">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Purpose</span>
+                <h2 class="section-title">Mission & Vision</h2>
+                <p class="section-description">Driving towards a future of excellence and innovation</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Mission Card -->
+                <div class="col-lg-6">
+                    <div class="mv-card mission-card">
+                        <div class="mv-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+                        <h3 class="mv-title">Our Mission</h3>
+                        <p class="mv-text">To provide exceptional automotive solutions that enhance the lives of our customers in Bhutan. We are dedicated to delivering world-class vehicles, outstanding service, and building lasting relationships with every customer who walks through our doors.</p>
+                        <ul class="mv-list">
+                            <li>Deliver premium quality vehicles</li>
+                            <li>Provide exceptional customer service</li>
+                            <li>Maintain highest standards of integrity</li>
+                            <li>Create value for our community</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="col-lg-6">
+                    <div class="mv-card vision-card">
+                        <div class="mv-icon">
+                            <i class="bi bi-eye"></i>
+                        </div>
+                        <h3 class="mv-title">Our Vision</h3>
+                        <p class="mv-text">To be the most trusted and preferred automotive partner in Bhutan, setting the benchmark for excellence in vehicle sales, service, and customer satisfaction. We envision a future where every Bhutanese family experiences the joy of owning a premium vehicle.</p>
+                        <ul class="mv-list">
+                            <li>Lead the automotive industry in Bhutan</li>
+                            <li>Pioneer sustainable mobility solutions</li>
+                            <li>Set new standards of excellence</li>
+                            <li>Build a legacy of trust and quality</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPANY TIMELINE SECTION -->
+    <section class="timeline-section section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Journey</span>
+                <h2 class="section-title">Company Timeline</h2>
+                <p class="section-description">A look at our growth and milestones over the years</p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2009</span>
+                        <h3 class="timeline-title">The Beginning</h3>
+                        <p class="timeline-text">KIA Bhutan was established as the first authorized KIA dealership in the Kingdom of Bhutan, bringing premium Korean automotive technology to the Himalayan nation.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2012</span>
+                        <h3 class="timeline-title">Service Center Launch</h3>
+                        <p class="timeline-text">Opened our state-of-the-art service center equipped with the latest diagnostic equipment and trained technicians to provide world-class maintenance.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2015</span>
+                        <h3 class="timeline-title">1000 Cars Milestone</h3>
+                        <p class="timeline-text">Celebrated the delivery of our 1000th vehicle, marking a significant milestone in our journey and reflecting the trust of Bhutanese customers.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2018</span>
+                        <h3 class="timeline-title">Showroom Expansion</h3>
+                        <p class="timeline-text">Expanded our showroom facility to accommodate the growing KIA lineup and provide customers with a premium buying experience.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2021</span>
+                        <h3 class="timeline-title">Digital Transformation</h3>
+                        <p class="timeline-text">Launched our digital platform for online bookings, virtual showroom tours, and enhanced customer engagement during the pandemic.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024</span>
+                        <h3 class="timeline-title">15 Years of Excellence</h3>
+                        <p class="timeline-text">Celebrating 15 years of serving Bhutan with over 1500 happy customers, continuing our commitment to excellence and innovation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTICS SECTION -->
+    <section class="about-stats">
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="row">
+                <!-- Stat 1 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+                        <div class="stat-number" data-target="1500">0</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-calendar-check"></i>
+                        </div>
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-car-front-fill"></i>
+                        </div>
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Vehicle Models</div>
+                    </div>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">Awards Won</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE VALUES SECTION -->
+    <section class="core-values section-padding bg-light">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">What Drives Us</span>
+                <h2 class="section-title">Our Core Values</h2>
+                <p class="section-description">The principles that guide everything we do</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Value 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-gem"></i>
+                        </div>
+                        <h3 class="value-title">Excellence</h3>
+                        <p class="value-text">We strive for excellence in everything we do, from vehicle quality to customer service, ensuring the highest standards at every touchpoint.</p>
+                    </div>
+                </div>
+
+                <!-- Value 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h3 class="value-title">Integrity</h3>
+                        <p class="value-text">We conduct our business with honesty and transparency, building trust through ethical practices and genuine relationships.</p>
+                    </div>
+                </div>
+
+                <!-- Value 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </div>
+                        <h3 class="value-title">Innovation</h3>
+                        <p class="value-text">We embrace innovation and continuously seek new ways to enhance our products, services, and customer experience.</p>
+                    </div>
+                </div>
+
+                <!-- Value 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-heart"></i>
+                        </div>
+                        <h3 class="value-title">Customer Focus</h3>
+                        <p class="value-text">Our customers are at the heart of everything we do. We listen, understand, and deliver solutions that exceed expectations.</p>
+                    </div>
+                </div>
+
+                <!-- Value 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h3 class="value-title">Teamwork</h3>
+                        <p class="value-text">We believe in the power of collaboration, working together as one team to achieve common goals and deliver outstanding results.</p>
+                    </div>
+                </div>
+
+                <!-- Value 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-tree"></i>
+                        </div>
+                        <h3 class="value-title">Sustainability</h3>
+                        <p class="value-text">We are committed to environmental responsibility, promoting sustainable practices and eco-friendly mobility solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM MEMBERS SECTION -->
+    <section class="team-section section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Meet Our Team</span>
+                <h2 class="section-title">Leadership Team</h2>
+                <p class="section-description">Kia Website Designers</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Team Member 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="TD89.jpeg" alt="Tshring Dorji(89)">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Tshring Dorji(89)</h3>
+                            <span class="team-role">Web pages designed on:<br>
+                            Home Page<br>
+                        About Us<br>
+                    All Vehicles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="TW.jpeg" alt="Tandin Wangchuk">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Tandin Wangchuk</h3>
+                            <span class="team-role">Web pages designed on:<br>
+                                Vehicle Details<br>
+                            Services<br>
+                        Finance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="TD88.jpeg" alt="Tshering Dorji(89)">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Tshering Dorji(88)</h3>
+                            <span class="team-role">Web pages designed on:<br>
+                                Offers<br>
+                            Book Test Drives<br>
+                        FAQ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="s.jpeg" alt="Singye Dorji">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Singye Dorji</h3>
+                            <span class="team-role">Web pages designed on:<br>
+                                News and Events<br>
+                            Customer Reviews<br>
+                        Contact Us</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION SECTION -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Ready to Experience KIA?</h2>
+                <p class="cta-text">Visit our showroom today and discover the perfect vehicle for your lifestyle</p>
+                <div class="cta-buttons">
+                    <a href="vehicles.html" class="btn btn-primary btn-lg">Explore Vehicles</a>
+                    <a href="test-drive.html" class="btn btn-outline-light btn-lg">Book Test Drive</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION
+         This footer is IDENTICAL on all pages -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Footer Column 1 - About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <span class="logo-text">KIA</span>
+                        <span class="logo-subtext">BHUTAN</span>
+                    </div>
+                    <p class="footer-about">KIA Bhutan is the authorized dealer for KIA vehicles in the Kingdom of Bhutan. We are committed to providing exceptional vehicles and services to our valued customers.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 - Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="vehicles.html">Vehicles</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 - Services -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Repairs</a></li>
+                        <li><a href="finance.html">Financing</a></li>
+                        <li><a href="test-drive.html">Test Drive</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 - Contact Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Norzin Lam, Thimphu, Bhutan</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+975 2 333 456</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>info@kiabhutan.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+         <p class="copyright">&copy; 2024 KIA Bhutan. All Rights Reserved.</p>
+        </div>
+    </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript for About Page -->
+    <script src="about.js"></script>
+</body>
+</html>

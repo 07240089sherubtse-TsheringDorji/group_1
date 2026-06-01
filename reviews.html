@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews | KIA Bhutan</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="reviews.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION SECTION
+         This navbar is IDENTICAL on all pages -->
+    <header>
+        <!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">KIA</span>
+                    <span class="logo-subtext">BHUTAN</span>
+                </a>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="vehicles.html" id="vehiclesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="vehiclesDropdown">
+                                <li><a class="dropdown-item" href="vehicles.html">All Vehicles</a></li>
+                                <li><a class="dropdown-item" href="vehicle-details.html">Vehicle Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="finance.html">Finance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="offers.html">Offers</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                                <li><a class="dropdown-item" href="news.html">News & Events</a></li>
+                                <li><a class="dropdown-item" href="reviews.html">Customer Reviews</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Test Drive Button -->
+                    <a href="test-drive.html" class="btn btn-primary nav-cta-btn">Book Test Drive</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="reviews-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-lg-8 mx-auto text-center">
+                    <span class="hero-badge">Happy Customers</span>
+                    <h1 class="hero-title">Customer Reviews</h1>
+                    <p class="hero-subtitle">Hear what our valued customers have to say about their KIA experience. Real stories from real people.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <span class="stat-number">4.8</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <span class="stat-number">350+</span>
+                        <span class="stat-label">5-Star Reviews</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Testimonials Carousel -->
+    <section class="featured-testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Featured</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Discover why KIA Bhutan is the preferred choice for quality vehicles</p>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="featured-testimonial">
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+                            <p class="testimonial-text">Buying my KIA Seltos from KIA Bhutan was the best decision I&apos;ve ever made. The team was incredibly helpful, and the after-sales service is exceptional. I couldn&apos;t be happier with my purchase!</p>
+                            <div class="testimonial-author">
+                                <img src="customer-1.jpg" alt="Tshering Dorji">
+                                <div class="author-info">
+                                    <h4>Tshering Dorji</h4>
+                                    <p>KIA Seltos Owner</p>
+                                    <div class="star-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="featured-testimonial">
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+                            <p class="testimonial-text">The KIA Sportage has transformed our family trips. Comfortable, reliable, and packed with features. The staff at KIA Bhutan made the buying process smooth and enjoyable.</p>
+                            <div class="testimonial-author">
+                                <img src="customer-2.jpg" alt="Karma Wangmo">
+                                <div class="author-info">
+                                    <h4>Karma Wangmo</h4>
+                                    <p>KIA Sportage Owner</p>
+                                    <div class="star-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="featured-testimonial">
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+                            <p class="testimonial-text">I switched to the KIA EV6 for a greener future. The technology is impressive, and the range is perfect for Bhutan&apos;s terrain. KIA Bhutan&apos;s support has been outstanding.</p>
+                            <div class="testimonial-author">
+                                <img src="customer-3.jpg" alt="Pema Tenzin">
+                                <div class="author-info">
+                                    <h4>Pema Tenzin</h4>
+                                    <p>KIA EV6 Owner</p>
+                                    <div class="star-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                        <i class="bi bi-arrow-left"></i>
+                    </button>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                    </div>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Grid -->
+    <section class="reviews-grid-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">All Reviews</span>
+                <h2 class="section-title">Customer Testimonials</h2>
+            </div>
+            <div class="row g-4" id="reviewsGrid">
+                <!-- Review Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="reviwer-1.jpg" alt="Sonam Choden">
+                            <div class="reviewer-info">
+                                <h4>Sonam Choden</h4>
+                                <p>KIA Sonet</p>
+                            </div>
+                            <div class="review-rating">
+                                <span class="rating-number">5.0</span>
+                            </div>
+                        </div>
+                        <div class="star-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">Perfect compact SUV for city driving. Fuel efficient and packed with modern features. The team at KIA Bhutan was very professional.</p>
+                        <span class="review-date">December 10, 2024</span>
+                    </div>
+                </div>
+                <!-- Review Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="reviwer-2.jpg" alt="Dorji Wangchuk">
+                            <div class="reviewer-info">
+                                <h4>Dorji Wangchuk</h4>
+                                <p>KIA Carnival</p>
+                            </div>
+                            <div class="review-rating">
+                                <span class="rating-number">5.0</span>
+                            </div>
+                        </div>
+                        <div class="star-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">The Carnival is perfect for my large family. Spacious, comfortable, and luxurious. Best MPV on the market!</p>
+                        <span class="review-date">December 5, 2024</span>
+                    </div>
+                </div>
+                <!-- Review Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="reviwer-3.jpg" alt="Yangche Lhamo">
+                            <div class="reviewer-info">
+                                <h4>Yangchen Lhamo</h4>
+                                <p>KIA Seltos</p>
+                            </div>
+                            <div class="review-rating">
+                                <span class="rating-number">4.5</span>
+                            </div>
+                        </div>
+                        <div class="star-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="review-text">Great value for money. The design is stunning and the drive quality exceeds expectations. Highly recommended!</p>
+                        <span class="review-date">November 28, 2024</span>
+                    </div>
+                </div>
+                <!-- Review Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="reviwer-4.jpg" alt="Kinley Tshering">
+                            <div class="reviewer-info">
+                                <h4>Kinley Tshering</h4>
+                                <p>KIA Sportage</p>
+                            </div>
+                            <div class="review-rating">
+                                <span class="rating-number">5.0</span>
+                            </div>
+                        </div>
+                        <div class="star-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">The new Sportage design is incredible. The panoramic display and ADAS features make every drive enjoyable and safe.</p>
+                        <span class="review-date">November 20, 2024</span>
+                    </div>
+                </div>
+                <!-- Review Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="reviwer-5.jpg" alt="Dechen Pem">
+                            <div class="reviewer-info">
+                                <h4>Dechen Pem</h4>
+                                <p>KIA EV6</p>
+                            </div>
+                            <div class="review-rating">
+                                <span class="rating-number">5.0</span>
+                            </div>
+                        </div>
+                        <div class="star-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">Switching to electric was the best decision. The EV6 handles Bhutan&apos;s mountain roads beautifully. Amazing performance!</p>
+                        <span class="review-date">November 15, 2024</span>
+                    </div>
+                </div>
+                <!-- Review Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="customer-3.jpg" alt="Ugyen Namgay">
+                            <div class="reviewer-info">
+                                <h4>Ugyen Namgay</h4>
+                                <p>KIA Sonet</p>
+                            </div>
+                            <div class="review-rating">
+                                <span class="rating-number">4.5</span>
+                            </div>
+                        </div>
+                        <div class="star-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="review-text">Excellent service from the KIA Bhutan team. They helped me choose the perfect car for my needs. Very satisfied!</p>
+                        <span class="review-date">November 8, 2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-light btn-lg" id="loadMoreReviews">Load More Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="success-stories">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Inspiring</span>
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Real customers sharing their KIA journey</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <img src="bhutan.jpg" alt="Family Road Trip">
+                        </div>
+                        <div class="story-content">
+                            <span class="story-tag">Family Adventure</span>
+                            <h3>From Thimphu to Bumthang: A Family Journey</h3>
+                            <p>The Wangchuk family shares their memorable road trip experience in their KIA Carnival, exploring the beautiful valleys of Bhutan.</p>
+                            <a href="#" class="read-story">Read Full Story <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <img src="car.avif" alt="First Car">
+                        </div>
+                        <div class="story-content">
+                            <span class="story-tag">First Car Experience</span>
+                            <h3>My First Car: A Dream Come True</h3>
+                            <p>Young entrepreneur Pema Deki shares how purchasing her first KIA Seltos marked a milestone in her professional journey.</p>
+                            <a href="#" class="read-story">Read Full Story <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Reviews Section -->
+    <section class="video-reviews">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Watch</span>
+                <h2 class="section-title">Video Reviews</h2>
+                <p class="section-subtitle">See what our customers have to say on camera</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="news-1.jpg" alt="Video Review">
+                            <div class="play-button">
+                                <i class="bi bi-play-fill"></i>
+                            </div>
+                            <span class="video-duration">3:45</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>KIA Seltos Review - Tshering&apos;s Experience</h4>
+                            <p>2.5K views</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="news-thumb-2.jpg" alt="Video Review">
+                            <div class="play-button">
+                                <i class="bi bi-play-fill"></i>
+                            </div>
+                            <span class="video-duration">5:20</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>Why I Chose KIA Sportage - Karma&apos;s Story</h4>
+                            <p>3.1K views</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="kia electic.jpg" alt="Video Review">
+                            <div class="play-button">
+                                <i class="bi bi-play-fill"></i>
+                            </div>
+                            <span class="video-duration">4:15</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>Electric Future - KIA EV6 Owner Review</h4>
+                            <p>4.8K views</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Write Review CTA -->
+    <section class="write-review-cta">
+        <div class="container">
+            <div class="cta-wrapper">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="cta-title">Share Your KIA Experience</h2>
+                        <p class="cta-text">Are you a proud KIA owner? We&apos;d love to hear about your experience. Your review helps other customers make informed decisions.</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="contact.html" class="btn btn-light btn-lg">Write a Review</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- FOOTER SECTION
+         This footer will be IDENTICAL on all pages -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Footer Column 1 - About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <span class="logo-text">KIA</span>
+                        <span class="logo-subtext">BHUTAN</span>
+                    </div>
+                    <p class="footer-about">KIA Bhutan is the authorized dealer for KIA vehicles in the Kingdom of Bhutan. We are committed to providing exceptional vehicles and services to our valued customers.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 - Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="vehicles.html">Vehicles</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 - Services -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Repairs</a></li>
+                        <li><a href="finance.html">Financing</a></li>
+                        <li><a href="test-drive.html">Test Drive</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 - Contact Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Norzin Lam, Thimphu, Bhutan</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+975 2 333 456</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>info@kiabhutan.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+        <p class="copyright">&copy; 2024 KIA Bhutan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom JS -->
+    <script src="reviews.js"></script>
+</body>
+</html>

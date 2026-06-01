@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KIA Bhutan Finance Options - Explore our flexible financing plans, EMI calculator, and bank partnerships for your dream KIA vehicle.">
+    <title>Finance Options | KIA Bhutan - Flexible Auto Financing</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="finance.css">
+</head>
+<body>
+ <!-- HEADER / NAVIGATION SECTION
+    This navbar is IDENTICAL on all pages-->
+    <header>
+        <!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">KIA</span>
+                    <span class="logo-subtext">BHUTAN</span>
+                </a>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="vehicles.html" id="vehiclesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="vehiclesDropdown">
+                                <li><a class="dropdown-item" href="vehicles.html">All Vehicles</a></li>
+                                <li><a class="dropdown-item" href="vehicle-details.html">Vehicle Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="finance.html">Finance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="offers.html">Offers</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                                <li><a class="dropdown-item" href="news.html">News & Events</a></li>
+                                <li><a class="dropdown-item" href="reviews.html">Customer Reviews</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Test Drive Button -->
+                    <a href="test-drive.html" class="btn btn-primary nav-cta-btn">Book Test Drive</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--  MAIN CONTENT AREA-->
+    <main>
+        <!-- WHY FINANCE WITH US SECTION-->
+        <section class="why-finance-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Why Finance With KIA Bhutan?</h2>
+                    <p class="section-subtitle">We make car ownership easy with competitive rates and flexible terms</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Benefit Card 1 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-percentage"></i>
+                            </div>
+                            <h3 class="benefit-title">Low Interest Rates</h3>
+                            <p class="benefit-text">Starting from just 8.5% per annum with our partner banks</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit Card 2 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3 class="benefit-title">Quick Approval</h3>
+                            <p class="benefit-text">Get your loan approved within 24-48 hours</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit Card 3 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <h3 class="benefit-title">Flexible Tenure</h3>
+                            <p class="benefit-text">Choose repayment periods from 12 to 84 months</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit Card 4 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h3 class="benefit-title">Minimal Documentation</h3>
+                            <p class="benefit-text">Simple paperwork with hassle-free processing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--EMI CALCULATOR SECTION -->
+        <section class="emi-calculator-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="calculator-info">
+                            <h2 class="section-title">EMI Calculator</h2>
+                            <p class="section-description">Plan your budget with our easy-to-use EMI calculator. Enter the loan amount, interest rate, and tenure to see your monthly payments instantly.</p>
+                            
+                            <div class="calculator-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Instant EMI calculation</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>View total interest payable</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Compare different scenarios</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="calculator-card">
+                            <h3 class="calculator-title">Calculate Your EMI</h3>
+                            
+                            <!-- Calculator Form -->
+                            <form id="emiCalculatorForm">
+                                <!-- Vehicle Price / Loan Amount -->
+                                <div class="form-group">
+                                    <label for="loanAmount" class="form-label">Loan Amount (Nu.)</label>
+                                    <input type="range" class="form-range" id="loanAmountRange" min="500000" max="10000000" step="100000" value="2000000">
+                                    <div class="range-values">
+                                        <span>Nu. 5,00,000</span>
+                                        <input type="text" class="form-control range-input" id="loanAmount" value="20,00,000" readonly>
+                                        <span>Nu. 1,00,00,000</span>
+                                    </div>
+                                </div>
+
+                                <!-- Interest Rate -->
+                                <div class="form-group">
+                                    <label for="interestRate" class="form-label">Interest Rate (% per annum)</label>
+                                    <input type="range" class="form-range" id="interestRateRange" min="6" max="18" step="0.5" value="10">
+                                    <div class="range-values">
+                                        <span>6%</span>
+                                        <input type="text" class="form-control range-input" id="interestRate" value="10%" readonly>
+                                        <span>18%</span>
+                                    </div>
+                                </div>
+
+                                <!-- Loan Tenure -->
+                                <div class="form-group">
+                                    <label for="loanTenure" class="form-label">Loan Tenure (Months)</label>
+                                    <input type="range" class="form-range" id="loanTenureRange" min="12" max="84" step="6" value="60">
+                                    <div class="range-values">
+                                        <span>12 months</span>
+                                        <input type="text" class="form-control range-input" id="loanTenure" value="60 months" readonly>
+                                        <span>84 months</span>
+                                    </div>
+                                </div>
+
+                                <!-- Calculate Button -->
+                                <button type="button" class="btn btn-calculate" id="calculateBtn">
+                                    <i class="fas fa-calculator"></i> Calculate EMI
+                                </button>
+                            </form>
+
+                            <!-- EMI Results -->
+                            <div class="emi-results" id="emiResults">
+                                <div class="result-item main-result">
+                                    <span class="result-label">Monthly EMI</span>
+                                    <span class="result-value" id="monthlyEmi">Nu. 0</span>
+                                </div>
+                                <div class="result-divider"></div>
+                                <div class="result-row">
+                                    <div class="result-item">
+                                        <span class="result-label">Principal Amount</span>
+                                        <span class="result-value" id="principalAmount">Nu. 0</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Total Interest</span>
+                                        <span class="result-value" id="totalInterest">Nu. 0</span>
+                                    </div>
+                                </div>
+                                <div class="result-item total-result">
+                                    <span class="result-label">Total Amount Payable</span>
+                                    <span class="result-value" id="totalAmount">Nu. 0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  FINANCE PLANS SECTION-->
+        <section class="finance-plans-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Our Finance Plans</h2>
+                    <p class="section-subtitle">Choose the plan that best fits your budget and needs</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Plan 1: Standard -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="plan-card">
+                            <div class="plan-header">
+                                <h3 class="plan-name">Standard Plan</h3>
+                                <div class="plan-rate">
+                                    <span class="rate-value">10%</span>
+                                    <span class="rate-label">per annum</span>
+                                </div>
+                            </div>
+                            <div class="plan-body">
+                                <ul class="plan-features">
+                                    <li><i class="fas fa-check"></i> Up to 80% financing</li>
+                                    <li><i class="fas fa-check"></i> Tenure up to 60 months</li>
+                                    <li><i class="fas fa-check"></i> Standard documentation</li>
+                                    <li><i class="fas fa-check"></i> Processing fee: 1%</li>
+                                    <li><i class="fas fa-check"></i> No prepayment penalty after 1 year</li>
+                                    <li><i class="fas fa-times"></i> No special insurance rates</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-plan">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Plan 2: Premium (Featured) -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="plan-card featured">
+                            <div class="plan-badge">Most Popular</div>
+                            <div class="plan-header">
+                                <h3 class="plan-name">Premium Plan</h3>
+                                <div class="plan-rate">
+                                    <span class="rate-value">8.5%</span>
+                                    <span class="rate-label">per annum</span>
+                                </div>
+                            </div>
+                            <div class="plan-body">
+                                <ul class="plan-features">
+                                    <li><i class="fas fa-check"></i> Up to 90% financing</li>
+                                    <li><i class="fas fa-check"></i> Tenure up to 72 months</li>
+                                    <li><i class="fas fa-check"></i> Minimal documentation</li>
+                                    <li><i class="fas fa-check"></i> Processing fee: 0.5%</li>
+                                    <li><i class="fas fa-check"></i> No prepayment penalty</li>
+                                    <li><i class="fas fa-check"></i> Special insurance rates</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-plan-featured">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Plan 3: Executive -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="plan-card">
+                            <div class="plan-header">
+                                <h3 class="plan-name">Executive Plan</h3>
+                                <div class="plan-rate">
+                                    <span class="rate-value">7.5%</span>
+                                    <span class="rate-label">per annum</span>
+                                </div>
+                            </div>
+                            <div class="plan-body">
+                                <ul class="plan-features">
+                                    <li><i class="fas fa-check"></i> Up to 100% financing</li>
+                                    <li><i class="fas fa-check"></i> Tenure up to 84 months</li>
+                                    <li><i class="fas fa-check"></i> Priority processing</li>
+                                    <li><i class="fas fa-check"></i> Zero processing fee</li>
+                                    <li><i class="fas fa-check"></i> No prepayment penalty</li>
+                                    <li><i class="fas fa-check"></i> Complimentary insurance</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-plan">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANK PARTNERSHIPS SECTION-->
+        <section class="bank-partners-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Our Banking Partners</h2>
+                    <p class="section-subtitle">We have partnered with leading banks in Bhutan for your convenience</p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- Bank 1 -->
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="bank-card">
+                            <div class="bank-logo">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h4 class="bank-name">Bank of Bhutan</h4>
+                            <p class="bank-rate">From 8.5% p.a.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bank 2 -->
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="bank-card">
+                            <div class="bank-logo">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                            <h4 class="bank-name">Bhutan National Bank</h4>
+                            <p class="bank-rate">From 9% p.a.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bank 3 -->
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="bank-card">
+                            <div class="bank-logo">
+                                <i class="fas fa-building-columns"></i>
+                            </div>
+                            <h4 class="bank-name">Druk PNB Bank</h4>
+                            <p class="bank-rate">From 9.5% p.a.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bank 4 -->
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="bank-card">
+                            <div class="bank-logo">
+                                <i class="fas fa-piggy-bank"></i>
+                            </div>
+                            <h4 class="bank-name">T Bank</h4>
+                            <p class="bank-rate">From 10% p.a.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCUMENTS REQUIRED SECTION -->
+        <section class="documents-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="documents-image">
+                            <img src="ffffff.svg" alt="Documentation Process" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="documents-content">
+                            <h2 class="section-title">Documents Required</h2>
+                            <p class="section-description">Simple and minimal documentation for a hassle-free loan process</p>
+
+                            <div class="document-list">
+                                <!-- For Salaried -->
+                                <div class="document-category">
+                                    <h4 class="category-title"><i class="fas fa-briefcase"></i> For Salaried Individuals</h4>
+                                    <ul class="doc-items">
+                                        <li><i class="fas fa-file-alt"></i> Valid Bhutan Citizenship ID Card</li>
+                                        <li><i class="fas fa-file-alt"></i> Last 3 months salary slips</li>
+                                        <li><i class="fas fa-file-alt"></i> Bank statements (6 months)</li>
+                                        <li><i class="fas fa-file-alt"></i> Employment certificate</li>
+                                        <li><i class="fas fa-file-alt"></i> Passport size photographs (2)</li>
+                                    </ul>
+                                </div>
+
+                                <!-- For Self-Employed -->
+                                <div class="document-category">
+                                    <h4 class="category-title"><i class="fas fa-store"></i> For Self-Employed</h4>
+                                    <ul class="doc-items">
+                                        <li><i class="fas fa-file-alt"></i> Valid Bhutan Citizenship ID Card</li>
+                                        <li><i class="fas fa-file-alt"></i> Business license copy</li>
+                                        <li><i class="fas fa-file-alt"></i> Bank statements (12 months)</li>
+                                        <li><i class="fas fa-file-alt"></i> Income proof / ITR</li>
+                                        <li><i class="fas fa-file-alt"></i> Passport size photographs (2)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINANCE FAQ SECTION-->
+        <section class="finance-faq-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Find answers to common finance-related queries</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion" id="financeFaqAccordion">
+                            <!-- FAQ 1 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                        What is the minimum down payment required?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#financeFaqAccordion">
+                                    <div class="accordion-body">
+                                        The minimum down payment varies based on the finance plan you choose. For our Standard Plan, you need at least 20% down payment. The Premium Plan requires 10%, and our Executive Plan offers up to 100% financing, meaning zero down payment for eligible customers.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 2 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                        How long does the loan approval process take?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#financeFaqAccordion">
+                                    <div class="accordion-body">
+                                        Our loan approval process is designed to be quick and efficient. Most applications are processed within 24-48 hours. Once approved, the disbursement typically happens within 3-5 business days, subject to document verification.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 3 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                        Can I prepay my loan before the tenure ends?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#financeFaqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, you can prepay your loan at any time. For the Standard Plan, there is no prepayment penalty after 1 year. Premium and Executive plans have no prepayment penalties at all, giving you the flexibility to close your loan whenever you want.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 4 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                        What is the maximum loan tenure available?
+                                    </button>
+                                </h2>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#financeFaqAccordion">
+                                    <div class="accordion-body">
+                                        The maximum loan tenure depends on your chosen plan. Standard Plan offers up to 60 months (5 years), Premium Plan up to 72 months (6 years), and Executive Plan up to 84 months (7 years). Longer tenure means lower EMIs but higher total interest.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 5 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                        Is insurance mandatory for car financing?
+                                    </button>
+                                </h2>
+                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#financeFaqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, comprehensive car insurance is mandatory for all financed vehicles. This protects both you and the lending institution. Our Premium and Executive plans offer special insurance rates, and the Executive Plan includes complimentary first-year insurance.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 6 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                                        What happens if I miss an EMI payment?
+                                    </button>
+                                </h2>
+                                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#financeFaqAccordion">
+                                    <div class="accordion-body">
+                                        Missing an EMI payment may attract late payment charges and can affect your credit score. We recommend setting up auto-debit to avoid missing payments. If you anticipate difficulty in making a payment, please contact us immediately to discuss alternative arrangements.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--APPLY FOR FINANCE CTA SECTION-->
+        <section class="finance-cta-section">
+            <div class="container">
+                <div class="cta-content text-center">
+                    <h2 class="cta-title">Ready to Finance Your Dream KIA?</h2>
+                    <p class="cta-text">Get in touch with our finance experts for personalized assistance</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-cta-primary">
+                            <i class="fas fa-envelope"></i> Contact Us
+                        </a>
+                        <a href="tel:+97517000000" class="btn btn-cta-secondary">
+                            <i class="fas fa-phone"></i> Call: +975 17 000 000
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--  FOOTER - Same across all pages -->
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Footer Column 1: About -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <span class="logo-text">KIA</span>
+                                <span class="logo-divider">|</span>
+                                <span class="logo-country">BHUTAN</span>
+                            </div>
+                            <p class="footer-about">KIA Bhutan is your trusted authorized dealer for KIA vehicles in the Kingdom of Bhutan. We provide world-class vehicles and exceptional service.</p>
+                            <div class="footer-social">
+                                <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="footer-title">Quick Links</h4>
+                            <ul class="footer-links">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="vehicles.html">Vehicles</a></li>
+                                <li><a href="services.html">Services</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Footer Column 3: Vehicles -->
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="footer-title">Our Vehicles</h4>
+                            <ul class="footer-links">
+                                <li><a href="vehicles.html">KIA Seltos</a></li>
+                                <li><a href="vehicles.html">KIA Sonet</a></li>
+                                <li><a href="vehicles.html">KIA Sportage</a></li>
+                                <li><a href="vehicles.html">KIA Carnival</a></li>
+                                <li><a href="vehicles.html">KIA EV6</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Footer Column 4: Contact Info -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="footer-title">Contact Us</h4>
+                            <ul class="footer-contact">
+                                <li>
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Norzin Lam, Thimphu, Bhutan</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-phone"></i>
+                                    <span>+975 2 123 456</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-envelope"></i>
+                                    <span>info@kiabhutan.com</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-clock"></i>
+                                    <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+        <p class="copyright">&copy; 2024 KIA Bhutan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!--  SCRIPTS-->
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="finance.js"></script>
+</body>
+</html>

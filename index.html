@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KIA Bhutan - Your trusted KIA dealership in Bhutan. Explore our range of vehicles, services, and exclusive offers.">
+    <title>KIA Bhutan - Home | Premium Vehicles in Bhutan</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS for Home Page -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!--   HEADER / NAVIGATION SECTION
+         This navbar is IDENTICAL on all pages -->
+    <header>
+        <!-- Main Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">KIA</span>
+                    <span class="logo-subtext">BHUTAN</span>
+                </a>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="vehicles.html" id="vehiclesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="vehiclesDropdown">
+                                <li><a class="dropdown-item" href="vehicles.html">All Vehicles</a></li>
+                                <li><a class="dropdown-item" href="vehicle-details.html">Vehicle Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="finance.html">Finance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="offers.html">Offers</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                                <li><a class="dropdown-item" href="news.html">News & Events</a></li>
+                                <li><a class="dropdown-item" href="reviews.html">Customer Reviews</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                                <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Test Drive Button -->
+                    <a href="test-drive.html" class="btn btn-primary nav-cta-btn">Book Test Drive</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION
+         Full-width banner with slider -->
+    <section class="hero-section">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" id="slide1">
+                <div class="hero-overlay"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Experience the Future of Driving</h1>
+                        <p class="hero-subtitle">Discover the all-new KIA lineup - Where innovation meets elegance</p>
+                        <div class="hero-buttons">
+                            <a href="vehicles.html" class="btn btn-primary btn-lg">Explore Vehicles</a>
+                            <a href="test-drive.html" class="btn btn-outline-light btn-lg">Book Test Drive</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide" id="slide2">
+                <div class="hero-overlay"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Unmatched Performance</h1>
+                        <p class="hero-subtitle">Power, efficiency, and style - All in one remarkable package</p>
+                        <div class="hero-buttons">
+                            <a href="vehicles.html" class="btn btn-primary btn-lg">View Collection</a>
+                            <a href="finance.html" class="btn btn-outline-light btn-lg">Finance Options</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="hero-slide" id="slide3">
+                <div class="hero-overlay"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Premium Service Excellence</h1>
+                        <p class="hero-subtitle">Your satisfaction is our commitment - Exceptional care for your KIA</p>
+                        <div class="hero-buttons">
+                            <a href="services.html" class="btn btn-primary btn-lg">Our Services</a>
+                            <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev-btn" aria-label="Previous slide"><i class="bi bi-chevron-left"></i></button>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+            <button class="slider-btn next-btn" aria-label="Next slide"><i class="bi bi-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- FEATURED VEHICLES SECTION
+         Showcasing popular KIA models -->
+    <section class="featured-vehicles section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Collection</span>
+                <h2 class="section-title">Featured Vehicles</h2>
+                <p class="section-description">Explore our most popular KIA models designed for every lifestyle</p>
+            </div>
+
+            <!-- Vehicle Cards Grid -->
+            <div class="row g-4">
+                <!-- Vehicle Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="vehicle-card">
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1619682817481-e994891cd1f5?w=600&h=400&fit=crop" alt="KIA Seltos">
+                            <span class="vehicle-badge">Popular</span>
+                        </div>
+                        <div class="vehicle-info">
+                            <h3 class="vehicle-name">KIA Seltos</h3>
+                            <p class="vehicle-type">Compact SUV</p>
+                            <div class="vehicle-specs">
+                                <span><i class="bi bi-speedometer2"></i> 1.5L Turbo</span>
+                                <span><i class="bi bi-gear-fill"></i> Automatic</span>
+                            </div>
+                            <div class="vehicle-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-value">Nu. 2,500,000</span>
+                            </div>
+                            <a href="vehicle-details.html" class="btn btn-dark w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="vehicle-card">
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&h=400&fit=crop" alt="KIA Sportage">
+                            <span class="vehicle-badge new">New</span>
+                        </div>
+                        <div class="vehicle-info">
+                            <h3 class="vehicle-name">KIA Sportage</h3>
+                            <p class="vehicle-type">Mid-Size SUV</p>
+                            <div class="vehicle-specs">
+                                <span><i class="bi bi-speedometer2"></i> 2.0L Engine</span>
+                                <span><i class="bi bi-gear-fill"></i> Automatic</span>
+                            </div>
+                            <div class="vehicle-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-value">Nu. 3,200,000</span>
+                            </div>
+                            <a href="vehicle-details.html" class="btn btn-dark w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="vehicle-card">
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&h=400&fit=crop" alt="KIA Carnival">
+                            <span class="vehicle-badge premium">Premium</span>
+                        </div>
+                        <div class="vehicle-info">
+                            <h3 class="vehicle-name">KIA Carnival</h3>
+                            <p class="vehicle-type">MPV / Minivan</p>
+                            <div class="vehicle-specs">
+                                <span><i class="bi bi-speedometer2"></i> 2.2L Diesel</span>
+                                <span><i class="bi bi-gear-fill"></i> Automatic</span>
+                            </div>
+                            <div class="vehicle-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-value">Nu. 4,500,000</span>
+                            </div>
+                            <a href="vehicle-details.html" class="btn btn-dark w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Button -->
+            <div class="text-center mt-5">
+                <a href="vehicles.html" class="btn btn-primary btn-lg">View All Vehicles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE KIA BHUTAN SECTION -->
+    <section class="why-choose section-padding bg-light">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Promise</span>
+                <h2 class="section-title">Why Choose KIA Bhutan</h2>
+                <p class="section-description">We are committed to providing you with the best automotive experience</p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h3 class="feature-title">Authorized Dealer</h3>
+                        <p class="feature-text">Official KIA dealership with genuine parts and certified service</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h3 class="feature-title">Quality Assurance</h3>
+                        <p class="feature-text">Every vehicle meets the highest standards of quality and safety</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-credit-card"></i>
+                        </div>
+                        <h3 class="feature-title">Easy Financing</h3>
+                        <p class="feature-text">Flexible payment plans and competitive financing options</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <h3 class="feature-title">24/7 Support</h3>
+                        <p class="feature-text">Round-the-clock customer support for all your needs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTICS COUNTER SECTION -->
+    <section class="stats-section">
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="row">
+                <!-- Stat 1 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="1500">0</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Vehicle Models</div>
+                    </div>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Expert Staff</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMER TESTIMONIALS SECTION -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-description">Real experiences from our valued customers</p>
+            </div>
+
+            <!-- Testimonials Slider -->
+            <div class="testimonials-slider">
+                <div class="row g-4">
+                    <!-- Testimonial 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="testimonial-text">"Exceptional service from start to finish. The team at KIA Bhutan made buying my first car an amazing experience. Highly recommended!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="customer-1.jpg" alt="Tshering Dorji">
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Tshering Dorji</h4>
+                                    <span class="author-role">KIA Seltos Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="testimonial-text">"The after-sales service is outstanding. They truly care about their customers. My Sportage has been running perfectly for 3 years now."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="customer-2.jpg" alt="Sonam Wangmo">
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Sonam Wangmo</h4>
+                                    <span class="author-role">KIA Sportage Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <p class="testimonial-text">"Professional team, transparent pricing, and genuine parts. KIA Bhutan is the best dealership in the country. Will definitely buy again!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="customer-3.jpg" alt="Karma Tenzin">
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Karma Tenzin</h4>
+                                    <span class="author-role">KIA Carnival Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Reviews Button -->
+            <div class="text-center mt-5">
+                <a href="reviews.html" class="btn btn-outline-dark btn-lg">View All Reviews</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST PROMOTIONS SECTION -->
+    <section class="promotions section-padding bg-light">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="section-subtitle">Special Deals</span>
+                <h2 class="section-title">Latest Promotions</h2>
+                <p class="section-description">Don't miss out on our exclusive offers and discounts</p>
+            </div>
+
+            <!-- Promotions Grid -->
+            <div class="row g-4">
+                <!-- Promo Card 1 -->
+                <div class="col-lg-6">
+                    <div class="promo-card">
+                        <div class="promo-image">
+                            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=400&fit=crop" alt="Year End Sale">
+                        </div>
+                        <div class="promo-content">
+                            <span class="promo-tag">Limited Time</span>
+                            <h3 class="promo-title">Year End Mega Sale</h3>
+                            <p class="promo-text">Get up to 15% off on selected KIA models. Offer valid till December 31st.</p>
+                            <a href="offers.html" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Promo Card 2 -->
+                <div class="col-lg-6">
+                    <div class="promo-card">
+                        <div class="promo-image">
+                            <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&h=400&fit=crop" alt="Free Service">
+                        </div>
+                        <div class="promo-content">
+                            <span class="promo-tag">Exclusive</span>
+                            <h3 class="promo-title">Free Service Package</h3>
+                            <p class="promo-text">Buy any new KIA and get 3 years of complimentary service maintenance.</p>
+                            <a href="offers.html" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Offers Button -->
+            <div class="text-center mt-5">
+                <a href="offers.html" class="btn btn-dark btn-lg">View All Offers</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="newsletter-title">Stay Updated</h2>
+                        <p class="newsletter-text">Subscribe to our newsletter for the latest news, offers, and updates from KIA Bhutan.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email address" required>
+                                <button type="submit" class="btn btn-primary">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION
+         This footer will be IDENTICAL on all pages -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Footer Column 1 - About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <span class="logo-text">KIA</span>
+                        <span class="logo-subtext">BHUTAN</span>
+                    </div>
+                    <p class="footer-about">KIA Bhutan is the authorized dealer for KIA vehicles in the Kingdom of Bhutan. We are committed to providing exceptional vehicles and services to our valued customers.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 - Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="vehicles.html">Vehicles</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 - Services -->
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Repairs</a></li>
+                        <li><a href="finance.html">Financing</a></li>
+                        <li><a href="test-drive.html">Test Drive</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 - Contact Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Norzin Lam, Thimphu, Bhutan</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+975 2 333 456</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>info@kiabhutan.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+        <p class="copyright">&copy; 2024 KIA Bhutan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript for Home Page -->
+    <script src="index.js"></script>
+</body>
+</html>

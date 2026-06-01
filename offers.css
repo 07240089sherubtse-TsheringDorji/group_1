@@ -1,0 +1,807 @@
+/* ==========================================
+   KIA Bhutan - Offers Page Styles
+   ========================================== */
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;      /* CHANGED: was #0a0a0a */
+    color: #1a1a1a;                 /* CHANGED: was #ffffff */
+    line-height: 1.6;
+}
+
+/* ============================================
+   MAIN NAVIGATION STYLES  — UNCHANGED
+============================================= */
+
+.main-navbar {
+    background-color: #000000;
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: baseline;
+    text-decoration: none;
+}
+
+.logo-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.logo-subtext {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #d9232d;
+    margin-left: 5px;
+    letter-spacing: 3px;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 18px;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #d9232d;
+}
+
+.dropdown-menu {
+    background-color: #1a1a1a;
+    border: none;
+    border-radius: 0;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+
+.dropdown-item {
+    color: #cccccc;
+    padding: 10px 20px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #d9232d;
+    color: #ffffff;
+}
+
+.nav-cta-btn {
+    background-color: #d9232d;
+    border: none;
+    color: #ffffff;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-left: 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-cta-btn:hover {
+    background-color: #b91c25;
+    color: #ffffff;
+}
+
+/* Hero Section — UNCHANGED */
+.offers-hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+    background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920&h=1080&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    padding-top: 100px;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(10, 10, 10, 0.9) 0%, rgba(10, 10, 10, 0.7) 100%);
+}
+
+.offers-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: #e53935;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Countdown Section — UNCHANGED */
+.countdown-section {
+    background-color: #e53935;
+    padding: 40px 0;
+}
+
+.countdown-wrapper {
+    padding: 0;
+}
+
+.countdown-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.countdown-title i {
+    margin-right: 10px;
+}
+
+.countdown-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0;
+}
+
+.countdown-timer {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+}
+
+.countdown-item {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 20px 25px;
+    border-radius: 10px;
+}
+
+.countdown-number {
+    display: block;
+    font-size: 42px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.countdown-label {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Section Styles */
+.section-header {
+    margin-bottom: 50px;
+}
+
+.section-badge {
+    display: inline-block;
+    background-color: rgba(229, 57, 53, 0.1);
+    color: #e53935;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;                 /* CHANGED: was #ffffff */
+}
+
+.section-subtitle {
+    font-size: 18px;
+    color: #666666;                 /* CHANGED: was #999999 */
+}
+
+/* Current Offers Section */
+.current-offers {
+    padding: 100px 0;
+    background-color: #ffffff;     /* CHANGED: was #0a0a0a */
+}
+
+.offer-card {
+    background-color: #f5f5f5;     /* CHANGED: was #1a1a1a */
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    position: relative;
+    height: 100%;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08); /* ADDED: subtle shadow for white bg */
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(229, 57, 53, 0.2);
+}
+
+.offer-card.featured {
+    border: 2px solid #e53935;
+}
+
+.offer-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #e53935;
+    color: #ffffff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    z-index: 2;
+}
+
+.offer-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.offer-card:hover .offer-image img {
+    transform: scale(1.1);
+}
+
+.offer-content {
+    padding: 25px;
+}
+
+.offer-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1a1a1a;                 /* CHANGED: was #ffffff */
+}
+
+.offer-description {
+    color: #666666;                 /* CHANGED: was #999999 */
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.offer-price {
+    margin-bottom: 20px;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #999999;                 /* CHANGED: was #666666 */
+    font-size: 14px;
+    display: block;
+}
+
+.sale-price {
+    color: #e53935;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Exchange Section */
+.exchange-section {
+    padding: 100px 0;
+    background-color: #f5f5f5;     /* CHANGED: was #111111 */
+}
+
+.exchange-content {
+    padding-right: 50px;
+}
+
+.section-text {
+    color: #666666;                 /* CHANGED: was #999999 */
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.exchange-benefits {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.exchange-benefits li {
+    padding: 10px 0;
+    color: #333333;                 /* CHANGED: was #cccccc */
+    font-size: 16px;
+}
+
+.exchange-benefits li i {
+    color: #e53935;
+    margin-right: 10px;
+}
+
+.exchange-image {
+    position: relative;
+}
+
+.exchange-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.exchange-badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: #e53935;
+    padding: 20px 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.bonus-amount {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.bonus-text {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+}
+
+/* Finance Section */
+.finance-section {
+    padding: 100px 0;
+    background-color: #ffffff;     /* CHANGED: was #0a0a0a */
+}
+
+.finance-card {
+    background-color: #f5f5f5;     /* CHANGED: was #1a1a1a */
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.4s ease;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.08); /* CHANGED: was rgba(255,255,255,0.1) */
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); /* ADDED */
+}
+
+.finance-card:hover {
+    transform: translateY(-10px);
+    border-color: #e53935;
+}
+
+.finance-icon {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(229, 57, 53, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.finance-icon i {
+    font-size: 36px;
+    color: #e53935;
+}
+
+.finance-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a1a1a;                 /* CHANGED: was #ffffff */
+}
+
+.finance-rate {
+    font-size: 28px;
+    font-weight: 800;
+    color: #e53935;
+    margin-bottom: 15px;
+}
+
+.finance-description {
+    color: #666666;                 /* CHANGED: was #999999 */
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Seasonal Section */
+.seasonal-section {
+    padding: 100px 0;
+    background-color: #f5f5f5;     /* CHANGED: was #111111 */
+}
+
+.seasonal-slide {
+    padding: 30px 0;
+}
+
+.seasonal-content {
+    padding: 30px;
+}
+
+.seasonal-badge {
+    display: inline-block;
+    background-color: #e53935;
+    color: #ffffff;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.seasonal-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;                 /* CHANGED: was #ffffff */
+}
+
+.seasonal-content p {
+    color: #666666;                 /* CHANGED: was #999999 */
+    margin-bottom: 25px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background-color: #e53935;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1;
+}
+
+.carousel-control-prev {
+    left: -25px;
+}
+
+.carousel-control-next {
+    right: -25px;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #cccccc;     /* CHANGED: was #444444 */
+    border: none;
+    margin: 0 5px;
+}
+
+.carousel-indicators button.active {
+    background-color: #e53935;
+}
+
+/* CTA Section — UNCHANGED */
+.cta-section {
+    padding: 80px 0;
+    background-color: #e53935;
+}
+
+.cta-wrapper {
+    padding: 0;
+}
+
+.cta-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.cta-text {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0;
+}
+
+.cta-section .btn-light {
+    background-color: #ffffff;
+    color: #e53935;
+    font-weight: 600;
+    padding: 12px 30px;
+}
+
+.cta-section .btn-light:hover {
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+.cta-section .btn-outline-light {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    padding: 12px 30px;
+}
+
+.cta-section .btn-outline-light:hover {
+    background-color: #ffffff;
+    color: #e53935;
+}
+
+/* Footer Styles — UNCHANGED */
+.footer {
+    background-color: #0a0a0a;
+    padding: 80px 0 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #e53935;
+    margin-bottom: 20px;
+}
+
+.footer-logo span {
+    color: #ffffff;
+}
+
+.footer-description {
+    color: #999999;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    background-color: #1a1a1a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #e53935;
+    transform: translateY(-3px);
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #999999;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #e53935;
+}
+
+.footer-contact {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-contact li {
+    color: #999999;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer-contact li i {
+    color: #e53935;
+    margin-top: 4px;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 40px 0 25px;
+}
+
+.footer-bottom {
+    font-size: 14px;
+    text-align: center;
+}
+
+.copyright {
+    color: #666666;
+    margin-bottom: 0;
+}
+
+.footer-bottom a {
+    color: #999999;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: #e53935;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 42px;
+    }
+    
+    .countdown-timer {
+        justify-content: center;
+        margin-top: 30px;
+    }
+    
+    .exchange-content {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+    
+    .section-title {
+        font-size: 32px;
+    }
+    
+    .cta-section .text-lg-end {
+        margin-top: 25px;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        display: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 32px;
+    }
+    
+    .hero-subtitle {
+        font-size: 16px;
+    }
+    
+    .countdown-timer {
+        gap: 10px;
+    }
+    
+    .countdown-item {
+        padding: 15px;
+    }
+    
+    .countdown-number {
+        font-size: 28px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .finance-card {
+        padding: 30px 20px;
+    }
+    
+    .cta-title {
+        font-size: 28px;
+    }
+    
+    .footer {
+        text-align: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .footer-bottom .text-md-end {
+        text-align: center;
+        margin-top: 15px;
+    }
+    
+    .footer-bottom a {
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 575px) {
+    .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    
+    .countdown-item {
+        padding: 10px 12px;
+    }
+    
+    .countdown-number {
+        font-size: 22px;
+    }
+    
+    .countdown-label {
+        font-size: 10px;
+    }
+}
